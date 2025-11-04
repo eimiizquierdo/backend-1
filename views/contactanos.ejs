@@ -1,0 +1,18 @@
+<%- include("templates/header.ejs") %>
+<h1 class="text-primary">Contactanos</h1>
+    <form action="/contactanos" id="multiplicacion" method="POST">
+        <label for="nombre">Nombre: 
+            <input class="form-control" type="text" name="nombre" id="nombre"></input>
+        </label>
+        <label for="edad">Edad:
+            <input class="form-control" type="text" name="edad" id="edad"> </input>
+        </label>
+        <br />
+        <br />
+        <label for="mensaje">Comentario:</label>
+        <input class="form-control" type="text" name="mensaje" id="mensaje"> </input>
+        <br />
+        <br />
+        <button class="btn btn-primary" id="botonEnviar" type="submit">Enviar :D</button>
+    </form>
+<%- include("templates/footer.ejs") %>
